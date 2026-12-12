@@ -1,0 +1,24 @@
+[
+  {
+    "id": "suku",
+    "title": "Suku",
+    "text": "Setiap angka pada barisan disebut suku.",
+    "terms": [2, 6, 10, 14],
+    "show": "index"
+  },
+  {
+    "id": "beda",
+    "title": "Beda (b)",
+    "text": "Beda adalah selisih tetap dua suku berdekatan.",
+    "terms": [2, 6, 10, 14],
+    "show": "jumps"
+  },
+  {
+    "id": "suku-ke-n",
+    "title": "Suku ke-n (Uₙ)",
+    "text": "Suku ke-n adalah suku pada urutan ke-n.",
+    "terms": [2, 6, 10, 14],
+    "show": "nth",
+    "highlight": 3
+  }
+]

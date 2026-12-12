@@ -1,0 +1,58 @@
+[
+  {
+    "id": "EX-1",
+    "title": "Menentukan suku ke-n",
+    "level": "L2",
+    "lines": [
+      "Soal: tentukan suku ke-9 dari barisan 3, 7, 11, 15, …",
+      "Langkah 1 — Yang ditanya: suku ke-9, jadi {n|n = 9}.",
+      "Langkah 2 — Suku pertama: {a|a = 3}.",
+      "Langkah 3 — Beda: 7 − 3 = 4, jadi {b|b = 4}. Cek: 11 − 7 = 4 ✔",
+      "Langkah 4 — Tulis rumus: Uₙ = a + (n − 1) × b",
+      "Langkah 5 — Masukkan angka: U₉ = {a|3} + ({n|9} − 1) × {b|4}",
+      "Langkah 6 — Hitung: U₉ = 3 + 8 × 4 = 3 + 32 = {u|35}",
+      "Cek: dari suku ke-1 ke suku ke-9 ada 8 lompatan sebesar 4. Jadi U₉ = {u|35} ✔"
+    ]
+  },
+  {
+    "id": "EX-2",
+    "title": "Menyusun rumus suku ke-n",
+    "level": "L3",
+    "lines": [
+      "Soal: barisan 2, 7, 12, 17, … Tentukan rumus suku ke-n dan suku ke-20.",
+      "Langkah 1 — {a|a = 2} dan beda 7 − 2 = 5, jadi {b|b = 5}.",
+      "Langkah 2 — Tulis rumus: Uₙ = {a|2} + (n − 1) × {b|5}",
+      "Langkah 3 — Kalikan: (n − 1) × 5 = 5n − 5",
+      "Langkah 4 — Sederhanakan: Uₙ = 2 + 5n − 5 = {u|5n − 3}",
+      "Langkah 5 — Suku ke-20: U₂₀ = 5 × {n|20} − 3 = 100 − 3 = {u|97}",
+      "Cek dengan rumus awal: U₂₀ = 2 + 19 × 5 = 2 + 95 = 97 ✔"
+    ]
+  },
+  {
+    "id": "EX-3",
+    "title": "Soal cerita",
+    "level": "L4",
+    "lines": [
+      "Soal: Raka menabung 10 ribu rupiah pada minggu pertama. Setiap minggu berikutnya bertambah 3 ribu rupiah. Berapa tabungan Raka pada minggu ke-12?",
+      "Langkah 1 — Yang ditanya: minggu ke-12, jadi {n|n = 12}.",
+      "Langkah 2 — Nilai awal (minggu pertama): {a|a = 10}.",
+      "Langkah 3 — Bertambah setiap minggu: {b|b = 3}.",
+      "Langkah 4 — Model: U₁₂ = {a|10} + ({n|12} − 1) × {b|3}",
+      "Langkah 5 — Hitung: U₁₂ = 10 + 11 × 3 = 10 + 33 = {u|43}",
+      "Langkah 6 — Kembali ke cerita: pada minggu ke-12, Raka menabung {u|43} ribu rupiah."
+    ]
+  },
+  {
+    "id": "EX-4",
+    "title": "Menilai jawaban teman",
+    "level": "L5",
+    "lines": [
+      "Soal: barisan 7, 12, 17, 22, … Tono menulis U₁₀ = 7 + 10 × 5 = 57. Benarkah?",
+      "Langkah 1 — {a|a = 7}, {b|b = 5}, dan {n|n = 10}.",
+      "Langkah 2 — Hitung sendiri: U₁₀ = {a|7} + ({n|10} − 1) × {b|5} = 7 + 9 × 5 = {u|52}",
+      "Langkah 3 — Bandingkan: jawaban Tono 57, hasil kita 52. Jawaban Tono salah.",
+      "Langkah 4 — Letak kesalahan: Tono mengalikan beda dengan 10.",
+      "Alasan: dari suku ke-1 ke suku ke-10 hanya ada 9 lompatan, jadi beda dikali (10 − 1) = 9."
+    ]
+  }
+]

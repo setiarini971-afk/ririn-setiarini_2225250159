@@ -1,0 +1,6 @@
+[
+  { "symbol": "a", "label": "a", "name": "suku pertama", "short": "Angka paling awal pada barisan." },
+  { "symbol": "b", "label": "b", "name": "beda", "short": "Selisih tetap dua suku berdekatan: suku sesudah − suku sebelum." },
+  { "symbol": "n", "label": "n", "name": "nomor suku", "short": "Urutan suku yang dicari. Suku ke-10 berarti n = 10." },
+  { "symbol": "u", "label": "Uₙ", "name": "suku ke-n", "short": "Nilai suku pada urutan ke-n. Uₙ = a + (n − 1) × b." }
+]

@@ -1,0 +1,12 @@
+[
+  { "id": "P01", "skill": "pola", "type": "next", "a": 3, "b": 5, "q": "Berapa suku berikutnya?" },
+  { "id": "P02", "skill": "pola", "type": "next", "a": 25, "b": -3, "q": "Barisan ini turun. Berapa suku berikutnya?" },
+  { "id": "P03", "skill": "beda", "type": "beda", "a": 1, "b": 9, "q": "Berapa beda barisan ini?" },
+  { "id": "P04", "skill": "beda", "type": "jumps", "a": 2, "b": 7, "n": 15, "q": "Dari suku ke-1 ke suku ke-15, ada berapa lompatan?" },
+  { "id": "P05", "skill": "rumus", "type": "nth", "a": 5, "b": 6, "n": 11, "q": "Berapa suku ke-11 barisan ini?" },
+  { "id": "P06", "skill": "rumus", "type": "formula", "a": 7, "b": 5, "q": "Manakah rumus suku ke-n yang benar?" },
+  { "id": "P07", "skill": "cerita", "type": "context", "a": 12, "b": 4, "n": 7, "unit": "stiker",
+    "q": "Rina menempel 12 stiker pada hari pertama. Setiap hari bertambah 4 stiker. Berapa stiker pada hari ke-7?" },
+  { "id": "P08", "skill": "cerita", "type": "context", "a": 50, "b": -6, "n": 6, "unit": "liter",
+    "q": "Tangki berisi 50 liter pada jam pertama. Setiap jam berkurang 6 liter. Berapa liter pada jam ke-6?" }
+]

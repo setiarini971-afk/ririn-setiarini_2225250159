@@ -1,0 +1,13 @@
+{
+  "appId": "id.ac.untirta.jejakpola",
+  "appName": "JejakPola",
+  "webDir": "dist",
+  "android": {
+    "adjustMarginsForEdgeToEdge": "auto"
+  },
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": false
+    }
+  }
+}

@@ -1,0 +1,32 @@
+[
+  { "id": "Q01", "type": "next", "a": 2, "b": 5, "q": "Berapa suku berikutnya?" },
+  { "id": "Q02", "type": "next", "a": 7, "b": 2, "q": "Berapa suku berikutnya?" },
+  { "id": "Q03", "type": "next", "a": 30, "b": -4, "q": "Barisan ini turun. Berapa suku berikutnya?" },
+  { "id": "Q04", "type": "next", "a": 1, "b": 6, "q": "Berapa suku berikutnya?" },
+
+  { "id": "Q05", "type": "beda", "a": 3, "b": 7, "q": "Berapa beda barisan ini?" },
+  { "id": "Q06", "type": "beda", "a": 40, "b": -5, "q": "Berapa beda barisan ini?" },
+  { "id": "Q07", "type": "beda", "a": 9, "b": 3, "q": "Berapa beda barisan ini?" },
+
+  { "id": "Q08", "type": "jumps", "a": 1, "b": 5, "n": 10, "q": "Dari suku ke-1 ke suku ke-10, ada berapa lompatan?" },
+  { "id": "Q09", "type": "jumps", "a": 10, "b": 10, "n": 25, "q": "Dari suku ke-1 ke suku ke-25, ada berapa lompatan?" },
+  { "id": "Q10", "type": "jumps", "a": 2, "b": 9, "n": 8, "q": "Dari suku ke-1 ke suku ke-8, ada berapa lompatan?" },
+
+  { "id": "Q11", "type": "nth", "a": 4, "b": 5, "n": 10, "q": "Berapa suku ke-10 barisan ini?" },
+  { "id": "Q12", "type": "nth", "a": 7, "b": 3, "n": 12, "q": "Berapa suku ke-12 barisan ini?" },
+  { "id": "Q13", "type": "nth", "a": 2, "b": 6, "n": 9, "q": "Berapa suku ke-9 barisan ini?" },
+  { "id": "Q14", "type": "nth", "a": 60, "b": -5, "n": 8, "q": "Barisan ini turun. Berapa suku ke-8?" },
+
+  { "id": "Q15", "type": "formula", "a": 5, "b": 4, "q": "Manakah rumus suku ke-n yang benar?" },
+  { "id": "Q16", "type": "formula", "a": 2, "b": 3, "q": "Manakah rumus suku ke-n yang benar?" },
+  { "id": "Q17", "type": "formula", "a": 10, "b": 6, "q": "Manakah rumus suku ke-n yang benar?" },
+
+  { "id": "Q18", "type": "context", "a": 10, "b": 5, "n": 8, "unit": "ribu rupiah",
+    "q": "Tia menabung 10 ribu rupiah pada minggu pertama. Setiap minggu tabungannya bertambah 5 ribu rupiah. Berapa tabungan Tia pada minggu ke-8?" },
+  { "id": "Q19", "type": "context", "a": 20, "b": 15, "n": 10, "unit": "koin",
+    "q": "Sebuah gim memberi 20 koin pada hari pertama. Setiap hari berikutnya bertambah 15 koin. Berapa koin pada hari ke-10?" },
+  { "id": "Q20", "type": "context", "a": 6, "b": 2, "n": 11, "unit": "kata",
+    "q": "Rani menghafal 6 kosakata baru pada hari pertama. Setiap hari bertambah 2 kata. Berapa kata pada hari ke-11?" },
+  { "id": "Q21", "type": "context", "a": 30, "b": -2, "n": 9, "unit": "cm",
+    "q": "Pada jam pertama tinggi lilin 30 cm. Setiap jam berikutnya, tingginya 2 cm lebih pendek. Berapa tinggi lilin pada jam ke-9?" }
+]

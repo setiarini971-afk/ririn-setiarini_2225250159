@@ -1,0 +1,154 @@
+/* Token desain JejakPola (design.md §2).
+   Warna semantik TETAP: a = biru, b = oranye, n = ungu, Uₙ = hijau.
+   Kode heks HANYA boleh ditulis di file ini (agents.md aturan 7). */
+
+:root {
+  /* Warna semantik unsur rumus */
+  --c-a: #2563eb;
+  --c-b: #ea580c;
+  --c-n: #7c3aed;
+  --c-u: #16a34a;
+
+  /* Latar lembut untuk slot/chip berwarna */
+  --c-a-soft: #dbeafe;
+  --c-b-soft: #ffedd5;
+  --c-n-soft: #ede9fe;
+  --c-u-soft: #dcfce7;
+
+  /* Teks untuk angka berwarna (kontras ≥ 4.5:1 di atas latar terang) */
+  --c-a-text: #1d4ed8;
+  --c-b-text: #c2410c;
+  --c-n-text: #6d28d9;
+  --c-u-text: #15803d;
+
+  /* Netral */
+  --c-text: #1f2937;
+  --c-muted: #4b5563;
+  --c-bg: #ffffff;
+  --c-surface: #f3f4f6;
+  --c-border: #d1d5db;
+  --c-primary: #1d4ed8;
+  --c-on-primary: #ffffff;
+  --c-warn: #b45309;
+  --c-warn-soft: #fef3c7;
+  --c-ok: #15803d;
+  --c-ok-soft: #dcfce7;
+  --c-overlay: rgba(17, 24, 39, 0.45);
+
+  /* Warna kubus 3D/2D (dibaca juga oleh three.js lewat getComputedStyle) */
+  --c-cube-a: #2563eb;
+  --c-cube-b: #ea580c;
+  --c-cube-hl: #fdba74;
+
+  /* Tipografi (rem → ikut skala ukuran teks di Pengaturan) */
+  --fs-body: 1.125rem; /* 18 sp */
+  --fs-instr: 1.25rem; /* 20 sp */
+  --fs-formula: 1.75rem; /* 28 sp */
+  --fs-small: 0.95rem;
+
+  --tap: 48px;
+  --radius: 12px;
+  --gap: 12px;
+
+  /* Tampilan berwarna + kedalaman 3D (keputusan pemilik proyek, 16 Nov 2026: "jangan putih polos").
+     Latar berupa gradasi lembut, bukan gambar, agar tidak mengganggu fokus. */
+  --c-page-1: #e0f2fe;
+  --c-page-2: #ede9fe;
+  --c-page-3: #fef3c7;
+  --c-card: #ffffff;
+  --c-header-1: #2563eb;
+  --c-header-2: #7c3aed;
+  --c-on-header: #ffffff;
+  --c-primary-deep: #1e3a8a;
+  --c-btn-deep: #9ca3af;
+  --c-tile-a-1: #3b82f6;
+  --c-tile-a-2: #1d4ed8;
+  --c-tile-a-deep: #1e3a8a;
+  --c-tile-b-1: #fb923c;
+  --c-tile-b-2: #ea580c;
+  --c-tile-b-deep: #9a3412;
+  --c-tile-n-1: #a78bfa;
+  --c-tile-n-2: #7c3aed;
+  --c-tile-n-deep: #4c1d95;
+  --c-tile-u-1: #4ade80;
+  --c-tile-u-2: #16a34a;
+  --c-tile-u-deep: #14532d;
+  --c-on-tile: #ffffff;
+  --shadow-3d: 0 6px 16px rgba(30, 41, 59, 0.14), 0 2px 4px rgba(30, 41, 59, 0.08);
+  --shadow-soft: 0 4px 12px rgba(30, 41, 59, 0.1);
+
+  /* Tema ceria (16 Nov 2026: pemilik proyek minta warna lebih menarik).
+     Warna semantik a/b/n/Uₙ di atas TIDAK diubah. */
+  --c-fun-1: #6366f1; /* nila */
+  --c-fun-2: #ec4899; /* merah muda */
+  --c-fun-3: #f59e0b; /* kuning jingga */
+  --c-fun-4: #06b6d4; /* biru toska */
+  --c-fun-1-deep: #3730a3;
+  --c-fun-2-deep: #9d174d;
+  --c-fun-3-deep: #92400e;
+  --c-fun-4-deep: #155e75;
+  --c-fun-1-soft: #e0e7ff;
+  --c-fun-2-soft: #fce7f3;
+  --c-fun-3-soft: #fef3c7;
+  --c-fun-4-soft: #cffafe;
+  --c-bright-1: #c7d2fe;
+  --c-bright-2: #fbcfe8;
+  --c-bright-3: #fde68a;
+  --c-bright-4: #a5f3fc;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --c-a: #60a5fa;
+    --c-b: #fb923c;
+    --c-n: #a78bfa;
+    --c-u: #4ade80;
+
+    --c-a-soft: #1e3a8a;
+    --c-b-soft: #7c2d12;
+    --c-n-soft: #4c1d95;
+    --c-u-soft: #14532d;
+
+    --c-a-text: #93c5fd;
+    --c-b-text: #fdba74;
+    --c-n-text: #c4b5fd;
+    --c-u-text: #86efac;
+
+    --c-text: #f9fafb;
+    --c-muted: #d1d5db;
+    --c-bg: #111827;
+    --c-surface: #1f2937;
+    --c-border: #374151;
+    --c-primary: #3b82f6;
+    --c-on-primary: #ffffff;
+    --c-warn: #fbbf24;
+    --c-warn-soft: #422006;
+    --c-ok: #4ade80;
+    --c-ok-soft: #14532d;
+    --c-overlay: rgba(0, 0, 0, 0.6);
+
+    --c-cube-a: #3b82f6;
+    --c-cube-b: #f97316;
+    --c-cube-hl: #fed7aa;
+
+    --c-page-1: #0f172a;
+    --c-page-2: #1e1b4b;
+    --c-page-3: #172554;
+    --c-card: #1f2937;
+    --c-header-1: #1d4ed8;
+    --c-header-2: #6d28d9;
+    --c-primary-deep: #1e3a8a;
+    --c-btn-deep: #111827;
+    --shadow-3d: 0 6px 16px rgba(0, 0, 0, 0.45), 0 2px 4px rgba(0, 0, 0, 0.3);
+    --shadow-soft: 0 4px 12px rgba(0, 0, 0, 0.35);
+
+    --c-fun-1-soft: #312e81;
+    --c-fun-2-soft: #831843;
+    --c-fun-3-soft: #78350f;
+    --c-fun-4-soft: #164e63;
+    --c-bright-1: #1e1b4b;
+    --c-bright-2: #500724;
+    --c-bright-3: #451a03;
+    --c-bright-4: #083344;
+  }
+}

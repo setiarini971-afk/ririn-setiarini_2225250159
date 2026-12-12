@@ -1,0 +1,22 @@
+[
+  { "id": "barisan", "keys": ["barisan aritmetika", "pola bilangan", "apa itu barisan", "barisan"],
+    "answer": "Barisan aritmetika adalah deretan angka yang selalu bertambah (atau berkurang) dengan jumlah yang sama. Contoh: 3, 7, 11, 15 selalu bertambah 4." },
+  { "id": "suku", "keys": ["apa itu suku", "suku itu", "arti suku", "suku"],
+    "answer": "Suku adalah setiap angka di dalam barisan. Pada 3, 7, 11, angka 3 adalah suku ke-1, angka 7 suku ke-2, dan angka 11 suku ke-3." },
+  { "id": "a", "keys": ["suku pertama", "apa itu a", "a itu", "arti a"],
+    "answer": "a adalah suku pertama, yaitu angka paling awal pada barisan. Pada 3, 7, 11, nilai a = 3." },
+  { "id": "beda", "keys": ["apa itu beda", "beda itu", "arti beda", "cara mencari beda", "selisih", "beda", "apa itu b", "b itu"],
+    "answer": "Beda (b) adalah selisih tetap dua suku berdekatan: suku sesudah − suku sebelum. Pada 3, 7, 11, beda = 7 − 3 = 4. Jika barisan turun, bedanya negatif." },
+  { "id": "n", "keys": ["apa itu n", "n itu", "arti n", "nomor suku"],
+    "answer": "n adalah nomor urut suku yang dicari. Jika ditanya suku ke-10, berarti n = 10." },
+  { "id": "un", "keys": ["apa itu un", "un itu", "arti un", "suku ke-n", "suku ke n"],
+    "answer": "Uₙ adalah nilai suku ke-n. Misalnya U₅ berarti nilai suku ke-5. Rumusnya Uₙ = a + (n − 1) × b." },
+  { "id": "rumus", "keys": ["rumus", "cara menghitung", "cara mencari suku", "bagaimana menghitung"],
+    "answer": "Rumus suku ke-n: Uₙ = a + (n − 1) × b. Langkahnya: (1) tentukan a, (2) tentukan b, (3) tentukan n, (4) masukkan ke rumus lalu hitung." },
+  { "id": "kenapa", "keys": ["kenapa n-1", "kenapa n − 1", "mengapa n-1", "mengapa n − 1", "kenapa dikurangi 1", "mengapa dikurangi", "kenapa n dikurangi", "mengapa", "kenapa"],
+    "answer": "Dari suku ke-1 ke suku ke-n ada (n − 1) lompatan. Contoh: dari suku ke-1 ke suku ke-5 hanya ada 4 lompatan. Setiap lompatan menambah b, jadi Uₙ = a + (n − 1) × b." },
+  { "id": "turun", "keys": ["barisan turun", "beda negatif", "berkurang", "menurun"],
+    "answer": "Jika barisan makin kecil, bedanya negatif. Contoh: 20, 17, 14 punya beda 17 − 20 = −3. Rumusnya tetap Uₙ = a + (n − 1) × b." },
+  { "id": "soal-cerita", "keys": ["soal cerita", "soal kontekstual", "cara mengerjakan soal cerita"],
+    "answer": "Pada soal cerita, cari dulu: nilai awal (a), tambahan tetap setiap kali (b), dan urutan yang ditanya (n). Lalu pakai Uₙ = a + (n − 1) × b." }
+]

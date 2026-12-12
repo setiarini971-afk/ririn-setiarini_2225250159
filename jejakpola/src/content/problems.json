@@ -1,0 +1,42 @@
+[
+  { "id": "L1-01", "level": "L1", "ml": "employing", "stem": "Perhatikan barisan berikut.", "terms": [2, 5, 8, 11], "a": 2, "b": 3 },
+  { "id": "L1-02", "level": "L1", "ml": "employing", "stem": "Perhatikan barisan berikut.", "terms": [1, 5, 9, 13], "a": 1, "b": 4 },
+  { "id": "L1-03", "level": "L1", "ml": "employing", "stem": "Perhatikan barisan berikut.", "terms": [10, 15, 20, 25], "a": 10, "b": 5 },
+  { "id": "L1-04", "level": "L1", "ml": "employing", "stem": "Perhatikan barisan berikut.", "terms": [7, 9, 11, 13], "a": 7, "b": 2 },
+  { "id": "L1-05", "level": "L1", "ml": "employing", "stem": "Perhatikan barisan berikut.", "terms": [3, 9, 15, 21], "a": 3, "b": 6 },
+  { "id": "L1-06", "level": "L1", "ml": "employing", "stem": "Barisan ini turun. Perhatikan baik-baik.", "terms": [20, 17, 14, 11], "a": 20, "b": -3 },
+
+  { "id": "L2-01", "level": "L2", "ml": "employing", "stem": "Tentukan suku ke-6 dari barisan 2, 6, 10, 14, …", "terms": [2, 6, 10, 14], "a": 2, "b": 4, "n": 6, "why": true },
+  { "id": "L2-02", "level": "L2", "ml": "employing", "stem": "Tentukan suku ke-7 dari barisan 1, 7, 13, 19, …", "terms": [1, 7, 13, 19], "a": 1, "b": 6, "n": 7 },
+  { "id": "L2-03", "level": "L2", "ml": "employing", "stem": "Tentukan suku ke-8 dari barisan 5, 9, 13, 17, …", "terms": [5, 9, 13, 17], "a": 5, "b": 4, "n": 8, "why": true },
+  { "id": "L2-04", "level": "L2", "ml": "employing", "stem": "Tentukan suku ke-6 dari barisan 2, 7, 12, 17, …", "terms": [2, 7, 12, 17], "a": 2, "b": 5, "n": 6 },
+  { "id": "L2-05", "level": "L2", "ml": "employing", "stem": "Tentukan suku ke-7 dari barisan 9, 11, 13, 15, …", "terms": [9, 11, 13, 15], "a": 9, "b": 2, "n": 7 },
+  { "id": "L2-06", "level": "L2", "ml": "employing", "stem": "Tentukan suku ke-8 dari barisan 4, 9, 14, 19, …", "terms": [4, 9, 14, 19], "a": 4, "b": 5, "n": 8, "why": true },
+
+  { "id": "L3-01", "level": "L3", "ml": "employing", "stem": "Diketahui barisan 3, 7, 11, 15, … Tentukan rumus suku ke-n, lalu hitung suku ke-20.", "terms": [3, 7, 11, 15], "a": 3, "b": 4, "n": 20, "why": true },
+  { "id": "L3-02", "level": "L3", "ml": "employing", "stem": "Diketahui barisan 2, 8, 14, 20, … Tentukan rumus suku ke-n, lalu hitung suku ke-15.", "terms": [2, 8, 14, 20], "a": 2, "b": 6, "n": 15 },
+  { "id": "L3-03", "level": "L3", "ml": "employing", "stem": "Diketahui barisan 11, 14, 17, 20, … Tentukan rumus suku ke-n, lalu hitung suku ke-24.", "terms": [11, 14, 17, 20], "a": 11, "b": 3, "n": 24 },
+  { "id": "L3-04", "level": "L3", "ml": "employing", "stem": "Diketahui barisan 1, 6, 11, 16, … Tentukan rumus suku ke-n, lalu hitung suku ke-30.", "terms": [1, 6, 11, 16], "a": 1, "b": 5, "n": 30 },
+  { "id": "L3-05", "level": "L3", "ml": "employing", "stem": "Diketahui barisan 12, 14, 16, 18, … Tentukan rumus suku ke-n, lalu hitung suku ke-40.", "terms": [12, 14, 16, 18], "a": 12, "b": 2, "n": 40, "why": true },
+  { "id": "L3-06", "level": "L3", "ml": "employing", "stem": "Diketahui barisan turun 50, 46, 42, 38, … Tentukan rumus suku ke-n, lalu hitung suku ke-12.", "terms": [50, 46, 42, 38], "a": 50, "b": -4, "n": 12 },
+
+  { "id": "L4-01", "level": "L4", "ml": "formulating", "stem": "Dimas menabung 7 ribu rupiah pada minggu pertama. Setiap minggu berikutnya, ia menabung 2 ribu rupiah lebih banyak daripada minggu sebelumnya. Berapa ribu rupiah yang ditabung Dimas pada minggu ke-12?", "a": 7, "b": 2, "n": 12, "counter": "minggu", "unit": "ribu rupiah" },
+  { "id": "L4-02", "level": "L4", "ml": "formulating", "stem": "Pada hari pertama, Lala berlari 4 putaran lapangan. Setiap hari berikutnya, ia berlari 2 putaran lebih banyak. Berapa putaran Lala berlari pada hari ke-15?", "a": 4, "b": 2, "n": 15, "counter": "hari", "unit": "putaran" },
+  { "id": "L4-03", "level": "L4", "ml": "formulating", "stem": "Di sebuah toko, kaleng susu ditata bertingkat. Tingkat pertama berisi 9 kaleng. Setiap tingkat berikutnya berisi 4 kaleng lebih banyak. Berapa kaleng pada tingkat ke-10?", "a": 9, "b": 4, "n": 10, "counter": "tingkat", "unit": "kaleng" },
+  { "id": "L4-04", "level": "L4", "ml": "formulating", "stem": "Sari membaca novel. Hari pertama ia membaca 12 halaman. Setiap hari berikutnya ia membaca 3 halaman lebih banyak. Berapa halaman yang dibaca Sari pada hari ke-8?", "a": 12, "b": 3, "n": 8, "counter": "hari", "unit": "halaman" },
+  { "id": "L4-05", "level": "L4", "ml": "formulating", "stem": "Kelas VIII membuat burung kertas untuk hiasan. Hari pertama mereka membuat 15 burung kertas. Setiap hari berikutnya bertambah 6 burung kertas. Berapa burung kertas yang dibuat pada hari ke-14?", "a": 15, "b": 6, "n": 14, "counter": "hari", "unit": "burung kertas" },
+  { "id": "L4-06", "level": "L4", "ml": "formulating", "stem": "Lampu hias dipasang pada tiang-tiang di jalan desa. Tiang pertama diberi 2 lampu. Setiap tiang berikutnya diberi 3 lampu lebih banyak. Berapa lampu pada tiang ke-20?", "a": 2, "b": 3, "n": 20, "counter": "tiang", "unit": "lampu" },
+
+  { "id": "L5-01", "level": "L5", "ml": "reasoning", "stem": "Perhatikan barisan 3, 8, 13, 18, … Sinta menghitung suku ke-12.", "terms": [3, 8, 13, 18], "a": 3, "b": 5, "n": 12,
+    "claim": { "name": "Sinta", "text": "U₁₂ = 3 + 12 × 5 = 63", "value": 63, "type": "n_instead" } },
+  { "id": "L5-02", "level": "L5", "ml": "reasoning", "stem": "Perhatikan barisan 10, 14, 18, 22, … Bima menghitung suku ke-9.", "terms": [10, 14, 18, 22], "a": 10, "b": 4, "n": 9,
+    "claim": { "name": "Bima", "text": "U₉ = 10 + 8 × 4 = 42", "value": 42, "type": "correct" } },
+  { "id": "L5-03", "level": "L5", "ml": "interpreting", "stem": "Ayu menabung 5 ribu rupiah pada minggu pertama. Setiap minggu berikutnya, tabungannya 3 ribu rupiah lebih banyak. Ayu menghitung tabungan pada minggu ke-10.", "a": 5, "b": 3, "n": 10, "counter": "minggu", "unit": "ribu rupiah",
+    "claim": { "name": "Ayu", "text": "Minggu ke-10 = 5 + 10 × 3 = 35 ribu rupiah", "value": 35, "type": "n_instead" } },
+  { "id": "L5-04", "level": "L5", "ml": "reasoning", "stem": "Perhatikan barisan 2, 9, 16, 23, … Doni menghitung suku ke-8.", "terms": [2, 9, 16, 23], "a": 2, "b": 7, "n": 8,
+    "claim": { "name": "Doni", "text": "U₈ = 2 + 7 × 9 = 65", "value": 65, "type": "wrong_b" } },
+  { "id": "L5-05", "level": "L5", "ml": "reasoning", "stem": "Perhatikan barisan 11, 13, 15, 17, … Putri menghitung suku ke-15.", "terms": [11, 13, 15, 17], "a": 11, "b": 2, "n": 15,
+    "claim": { "name": "Putri", "text": "U₁₅ = 11 + 14 × 2 = 39", "value": 39, "type": "correct" } },
+  { "id": "L5-06", "level": "L5", "ml": "interpreting", "stem": "Gilang berlatih push-up. Hari pertama ia melakukan 6 push-up. Setiap hari berikutnya bertambah 5 push-up. Gilang menghitung banyak push-up pada hari ke-20.", "a": 6, "b": 5, "n": 20, "counter": "hari", "unit": "push-up",
+    "claim": { "name": "Gilang", "text": "Hari ke-20 = 6 + 20 × 5 = 106 push-up", "value": 106, "type": "n_instead" } }
+]

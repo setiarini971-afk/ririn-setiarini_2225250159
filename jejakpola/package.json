@@ -1,0 +1,36 @@
+{
+  "name": "jejakpola",
+  "version": "0.1.0",
+  "private": true,
+  "description": "JejakPola — belajar pola bilangan aritmetika (SMP kelas VIII) dengan pengelolaan cognitive load",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host",
+    "test": "vitest run",
+    "lint": "eslint src scripts tests",
+    "check:items": "node scripts/check-items.js",
+    "android": "npm run check:items && npm test && npm run build && npx cap sync android",
+    "android:open": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor-community/text-to-speech": "^6.1.0",
+    "@capacitor/app": "^7.1.2",
+    "@capacitor/core": "^7.6.10",
+    "@capacitor/filesystem": "^7.1.9",
+    "@capacitor/network": "^7.0.4",
+    "@capacitor/preferences": "^7.0.4",
+    "@capacitor/share": "^7.0.4",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^7.6.10",
+    "@capacitor/cli": "^7.6.10",
+    "@eslint/js": "^9.39.5",
+    "eslint": "^9.39.5",
+    "globals": "^15.15.0",
+    "vite": "^6.4.6",
+    "vitest": "^3.2.7"
+  }
+}

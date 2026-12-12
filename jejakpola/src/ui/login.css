@@ -1,0 +1,301 @@
+/* Layar masuk (S0): sambutan + tangga kubus 3D (CSS murni, tanpa three.js agar ringan).
+   Warna hanya lewat token (agents.md aturan 7). */
+.welcome {
+  text-align: center;
+  padding: 8px 0 4px;
+}
+
+.welcome-title {
+  margin: 4px 0 0;
+  font-size: 1.7rem;
+  font-weight: 900;
+  background: linear-gradient(90deg, var(--c-header-1), var(--c-header-2));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.welcome-sub {
+  margin: 2px 0 0;
+  color: var(--c-muted);
+  font-weight: 600;
+}
+
+.stairs3d-art {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 16px;
+  padding: 28px 0 6px;
+}
+
+.cube-col {
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+}
+
+.cube-label {
+  margin-top: 6px;
+  font-weight: 800;
+  color: var(--c-n-text);
+}
+
+/* Kubus isometrik: depan + atas + samping. Ukuran lewat --cube & --depth. */
+.stairs3d-art {
+  --cube: 26px;
+  --depth: 9px;
+}
+
+.stairs3d-art.small {
+  --cube: 11px;
+  --depth: 4px;
+  gap: 5px;
+  padding: 6px 2px 2px;
+}
+
+.card .stairs3d-art {
+  --cube: 22px;
+  --depth: 8px;
+  padding-top: 16px;
+}
+
+.cube3d {
+  position: relative;
+  width: var(--cube);
+  height: var(--cube);
+  margin-right: var(--depth);
+}
+
+.cube3d i {
+  position: absolute;
+  background: var(--cube-color);
+}
+
+.cube3d i:nth-child(1) {
+  inset: 0;
+  border-radius: 2px;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.12);
+}
+
+.cube3d i:nth-child(2) {
+  left: 0;
+  top: calc(var(--depth) * -1);
+  width: var(--cube);
+  height: var(--depth);
+  transform: skewX(-45deg);
+  transform-origin: bottom left;
+  filter: brightness(1.3);
+}
+
+.cube3d i:nth-child(3) {
+  top: 0;
+  right: calc(var(--depth) * -1);
+  width: var(--depth);
+  height: var(--cube);
+  transform: skewY(-45deg);
+  transform-origin: top left;
+  filter: brightness(0.7);
+}
+
+/* ---------- Tangga kubus 3D yang bisa diputar (ui/cubes.js) ---------- */
+.cube-viewer {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cube-viewer-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: var(--fs-small);
+}
+
+.scene3d {
+  position: relative;
+  perspective: 700px;
+  touch-action: none; /* geser = memutar gambar, bukan menggulir layar */
+  cursor: grab;
+  user-select: none;
+  border-radius: 14px;
+  background: radial-gradient(ellipse at 50% 85%, var(--c-n-soft), transparent 70%);
+}
+
+.scene3d.dragging {
+  cursor: grabbing;
+}
+
+.scene3d.small {
+  width: 56px;
+  perspective: 300px;
+  cursor: default;
+  background: none;
+  touch-action: auto;
+}
+
+.world3d {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 0;
+  height: 0;
+  transform-style: preserve-3d;
+  transition: transform 0.05s linear;
+}
+
+.c3 {
+  position: absolute;
+  width: var(--s);
+  height: var(--s);
+  transform-style: preserve-3d;
+}
+
+.c3 .f {
+  position: absolute;
+  width: var(--s);
+  height: var(--s);
+  background: var(--cube-color);
+  border: 1px solid rgba(0, 0, 0, 0.18);
+  backface-visibility: hidden;
+}
+
+.c3-a { --cube-color: var(--c-cube-a); }
+.c3-b { --cube-color: var(--c-cube-b); }
+
+.c3 .front  { transform: translateZ(calc(var(--s) / 2)); }
+.c3 .back   { transform: rotateY(180deg) translateZ(calc(var(--s) / 2)); filter: brightness(0.75); }
+.c3 .right  { transform: rotateY(90deg) translateZ(calc(var(--s) / 2)); filter: brightness(0.8); }
+.c3 .left   { transform: rotateY(-90deg) translateZ(calc(var(--s) / 2)); filter: brightness(0.9); }
+.c3 .top    { transform: rotateX(90deg) translateZ(calc(var(--s) / 2)); filter: brightness(1.3); }
+.c3 .bottom { transform: rotateX(-90deg) translateZ(calc(var(--s) / 2)); filter: brightness(0.6); }
+
+.lbl3d {
+  position: absolute;
+  width: var(--s);
+  text-align: center;
+  font-weight: 800;
+  font-size: 0.85rem;
+  color: var(--c-n-text);
+}
+
+/* Logo 3D di kartu sambutan Beranda */
+.hero-logo {
+  background: var(--c-card);
+  border-radius: 12px;
+  padding: 2px 6px 4px;
+  box-shadow: var(--shadow-soft);
+}
+
+/* Angka barisan tampil sebagai balok 3D */
+.seq .term {
+  background: linear-gradient(180deg, var(--c-card), var(--c-surface));
+  border-radius: 10px;
+  padding: 6px 10px;
+  box-shadow: 0 4px 0 var(--c-border), 0 6px 10px rgba(30, 41, 59, 0.12);
+}
+
+.seq .term.sem-a {
+  background: var(--c-a-soft);
+  box-shadow: 0 4px 0 var(--c-a), 0 6px 10px rgba(30, 41, 59, 0.12);
+}
+
+.seq .term.sem-u {
+  background: var(--c-u-soft);
+  box-shadow: 0 4px 0 var(--c-u), 0 6px 10px rgba(30, 41, 59, 0.12);
+}
+
+.seq .jump {
+  background: var(--c-b-soft);
+  border-radius: 999px;
+  padding: 2px 8px;
+  box-shadow: 0 3px 0 var(--c-b);
+}
+
+.cube3d-a { --cube-color: var(--c-cube-a); }
+.cube3d-b { --cube-color: var(--c-cube-b); }
+
+/* Kubus jatuh sekali saat layar dibuka (bermakna: tiap suku bertambah b kubus). Tidak berulang. */
+.cube-col .cube3d {
+  animation: cube-drop 0.35s ease-out both;
+  animation-delay: calc(var(--col) * 0.12s);
+}
+
+@keyframes cube-drop {
+  from { transform: translateY(-24px); opacity: 0; }
+  to { transform: none; opacity: 1; }
+}
+
+.lite .cube-col .cube3d {
+  animation: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cube-col .cube3d {
+    animation: none;
+  }
+}
+
+.name-input {
+  font-size: 1.25rem;
+  min-height: 56px;
+  text-align: center;
+  border-radius: 14px;
+  border: 2px solid var(--c-border);
+  box-shadow: inset 0 3px 6px rgba(30, 41, 59, 0.08);
+}
+
+.name-input:focus {
+  outline: none;
+  border-color: var(--c-primary);
+}
+
+.btn-big {
+  min-height: 56px;
+  font-size: 1.2rem;
+  font-weight: 800;
+}
+
+.name-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.name-chip {
+  min-height: var(--tap);
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: none;
+  font-weight: 700;
+  color: var(--c-on-tile);
+  background: linear-gradient(145deg, var(--c-tile-n-1), var(--c-tile-n-2));
+  box-shadow: 0 4px 0 var(--c-tile-n-deep);
+  cursor: pointer;
+}
+
+.name-chip:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 var(--c-tile-n-deep);
+}
+
+/* Jawaban AI di Tanya JejakPola */
+.bubble.ai {
+  border-left-color: var(--c-b);
+}
+
+.ai-badge {
+  display: inline-block;
+  margin-bottom: 4px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: var(--fs-small);
+  font-weight: 700;
+  background: var(--c-b-soft);
+  color: var(--c-b-text);
+}
+
+.ai-text p {
+  margin: 4px 0;
+}
